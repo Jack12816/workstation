@@ -482,6 +482,7 @@ libksysguard
 libnetfilter_acct
 libreoffice-fresh
 libreoffice-fresh-de
+libsoup-docs
 libtraceevent
 libva-intel-driver
 libva-utils
