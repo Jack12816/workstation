@@ -455,7 +455,9 @@ kxmlgui5
 lftp
 lib32-alsa-lib
 lib32-alsa-plugins
+lib32-audit
 lib32-fakeroot
+lib32-flex
 lib32-gcc-libs
 lib32-gperftools
 lib32-libao
