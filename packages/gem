@@ -46,7 +46,7 @@ repl_type_completor 0.1.17
 resolv-replace 0.2.0
 rexml 3.4.4
 rinda 0.2.0
-rss 0.3.3
+rss 0.3.4
 ruby-augeas 0.6.0
 scanf 1.0.0
 semantic_puppet 1.1.1
