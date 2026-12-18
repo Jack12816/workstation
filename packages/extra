@@ -1068,7 +1068,6 @@ xcolor
 xdg-desktop-portal-kde
 xdotool
 xf86-input-evdev
-xf86-input-joystick
 xf86-input-libinput
 xf86-input-synaptics
 xf86-input-vmmouse
@@ -1079,10 +1078,8 @@ xf86-video-dummy
 xf86-video-fbdev
 xf86-video-intel
 xf86-video-nouveau
-xf86-video-openchrome
 xf86-video-qxl
 xf86-video-vesa
-xf86-video-vmware
 xf86-video-voodoo
 xfsprogs
 xinetd
