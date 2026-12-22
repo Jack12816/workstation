@@ -1,51 +1,26 @@
 <!-- TOC-START -->
-- [System Specs](#system-specs)
-- [Hardware Setup](#hardware-setup)
-  - [BIOS / EFI](#bios--efi)
-    - [CPU](#cpu)
-      - [LLC Prefetch](#llc-prefetch)
-  - [Starting ArchLinux Installation](#starting-archlinux-installation)
-    - [Verify the EFI boot mode](#verify-the-efi-boot-mode)
-    - [Setup Network](#setup-network)
-    - [Update the system clock](#update-the-system-clock)
-  - [NVMe](#nvme)
-    - [Sector Size](#sector-size)
-    - [Overprovisioning](#overprovisioning)
-    - [Firmware Updates](#firmware-updates)
-    - [Benchmark](#benchmark)
-  - [RAID](#raid)
-    - [Partition the drives](#partition-the-drives)
-    - [Clean any old RAID configuration](#clean-any-old-raid-configuration)
-    - [Root partition (RAID0)](#root-partition-raid0)
-  - [Filesystem](#filesystem)
-    - [ESP / EFI system partion (/boot)](#esp--efi-system-partion-boot)
-    - [Root partition (/)](#root-partition-)
-- [Software Installation](#software-installation)
-  - [ArchLinux](#archlinux)
-  - [Bootloader](#bootloader)
-  - [First Reboot](#first-reboot)
-- [Configuration](#configuration)
-  - [Network Teaming](#network-teaming)
-  - [Periodic TRIM](#periodic-trim)
-  - [Time synchronization](#time-synchronization)
-  - [Performance Monitoring](#performance-monitoring)
-  - [Performance Tuning](#performance-tuning)
-    - [Kernel Parameters](#kernel-parameters)
-      - [Disable CPU exploit mitigations](#disable-cpu-exploit-mitigations)
-      - [Disable Watchdogs](#disable-watchdogs)
-    - [Automatic IRQ/CPU balancing](#automatic-irqcpu-balancing)
-    - [Kernel Settings](#kernel-settings)
-    - [Package Compilation in tmpfs](#package-compilation-in-tmpfs)
-    - [Browser profiles in RAM disk](#browser-profiles-in-ram-disk)
-    - [Docker Repository in RAM disk](#docker-repository-in-ram-disk)
-  - [GPU Configuration](#gpu-configuration)
-  - [UPS Configuration](#ups-configuration)
-  - [SMART Configuration](#smart-configuration)
-  - [Printer](#printer)
-  - [PC Speaker (bell/beep)](#pc-speaker-bellbeep)
-  - [Backups](#backups)
-  - [Boot Splash](#boot-splash)
-- [Benchmarking](#benchmarking)
+#
+# Fatal error in , line 0
+# Check failed: 12 == (*__errno_location ()).
+#
+#
+#
+#FailureMessage Object: 0x7ffe423c2dd0
+----- Native stack trace -----
+ 1: 0x558d87bdc316  [node]
+ 2: 0x558d88273f20 V8_Fatal(char const*, ...) [node]
+ 3: 0x558d88278708 v8::base::OS::SetPermissions(void*, unsigned long, v8::base::OS::MemoryPermission) [node]
+ 4: 0x558d88c17a83  [node]
+ 5: 0x558d88cb82c7  [node]
+ 6: 0x558d88bdf411  [node]
+ 7: 0x558d891a6428  [node]
+ 8: 0x558d88a2738c v8::Isolate::Initialize(v8::Isolate*, v8::Isolate::CreateParams const&) [node]
+ 9: 0x558d87a0e252 node::NewIsolate(v8::Isolate::CreateParams*, uv_loop_s*, node::MultiIsolatePlatform*, node::SnapshotData const*, node::IsolateSettings const&) [node]
+10: 0x558d87b91b87 node::NodeMainInstance::NodeMainInstance(node::SnapshotData const*, uv_loop_s*, node::MultiIsolatePlatform*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) [node]
+11: 0x558d87acff80 node::Start(int, char**) [node]
+12: 0x7f38bba27781  [/usr/lib/libc.so.6]
+13: 0x7f38bba278b9 __libc_start_main [/usr/lib/libc.so.6]
+14: 0x558d879e5c95 _start [node]
 <!-- TOC-END -->
 
 # System Specs
