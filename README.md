@@ -5,22 +5,22 @@
 #
 #
 #
-#FailureMessage Object: 0x7ffe4b05fd80
+#FailureMessage Object: 0x7fff9afb4a50
 ----- Native stack trace -----
- 1: 0x56490603f316  [node]
- 2: 0x5649066d6f20 V8_Fatal(char const*, ...) [node]
- 3: 0x5649066db708 v8::base::OS::SetPermissions(void*, unsigned long, v8::base::OS::MemoryPermission) [node]
- 4: 0x56490707aa83  [node]
- 5: 0x56490711b2c7  [node]
- 6: 0x564907042411  [node]
- 7: 0x564907609428  [node]
- 8: 0x564906e8a38c v8::Isolate::Initialize(v8::Isolate*, v8::Isolate::CreateParams const&) [node]
- 9: 0x564905e71252 node::NewIsolate(v8::Isolate::CreateParams*, uv_loop_s*, node::MultiIsolatePlatform*, node::SnapshotData const*, node::IsolateSettings const&) [node]
-10: 0x564905ff4b87 node::NodeMainInstance::NodeMainInstance(node::SnapshotData const*, uv_loop_s*, node::MultiIsolatePlatform*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) [node]
-11: 0x564905f32f80 node::Start(int, char**) [node]
-12: 0x7f072ec27781  [/usr/lib/libc.so.6]
-13: 0x7f072ec278b9 __libc_start_main [/usr/lib/libc.so.6]
-14: 0x564905e48c95 _start [node]
+ 1: 0x561900d7f316  [node]
+ 2: 0x561901416f20 V8_Fatal(char const*, ...) [node]
+ 3: 0x56190141b708 v8::base::OS::SetPermissions(void*, unsigned long, v8::base::OS::MemoryPermission) [node]
+ 4: 0x561901dbaa83  [node]
+ 5: 0x561901e5b2c7  [node]
+ 6: 0x561901d82411  [node]
+ 7: 0x561902349428  [node]
+ 8: 0x561901bca38c v8::Isolate::Initialize(v8::Isolate*, v8::Isolate::CreateParams const&) [node]
+ 9: 0x561900bb1252 node::NewIsolate(v8::Isolate::CreateParams*, uv_loop_s*, node::MultiIsolatePlatform*, node::SnapshotData const*, node::IsolateSettings const&) [node]
+10: 0x561900d34b87 node::NodeMainInstance::NodeMainInstance(node::SnapshotData const*, uv_loop_s*, node::MultiIsolatePlatform*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) [node]
+11: 0x561900c72f80 node::Start(int, char**) [node]
+12: 0x7f64d7027781  [/usr/lib/libc.so.6]
+13: 0x7f64d70278b9 __libc_start_main [/usr/lib/libc.so.6]
+14: 0x561900b88c95 _start [node]
 <!-- TOC-END -->
 
 # System Specs
